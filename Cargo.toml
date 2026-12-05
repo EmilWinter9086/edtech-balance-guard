@@ -1,0 +1,12 @@
+[package]
+name = "edtech-balance-guard"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "receipt_sender"
+path = "src/receipt_sender.rs"
+
+[[bin]]
+name = "course-delivery"
+path = "src/main.rs"
